@@ -1,0 +1,5 @@
+{
+  "name": "Reverse Snake",
+  "description": "A reverse snake game where the goal is to shrink your snake and reach the finish line.",
+  "requestFramePermissions": []
+}
